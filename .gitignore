@@ -1,0 +1,6 @@
+# Literature: full-text PDFs are kept locally only (copyright).
+# Notes and the literature README are tracked.
+literature/**/*.pdf
+
+# IDE settings (PyCharm)
+.idea/
